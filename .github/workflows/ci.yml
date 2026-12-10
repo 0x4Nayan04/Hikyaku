@@ -70,7 +70,7 @@ jobs:
 
       - run: pnpm build
 
-      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm exec playwright install --only-shell chromium
 
       # Unit/integration share webhooks_test + Redis db 15; flush so bootstrap sees zero users
       # and auth rate-limit keys do not leak into smoke.
