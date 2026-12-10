@@ -1,4 +1,15 @@
 **/node_modules
+.pnpm-store
+.project-kb
+.deepsec
+.scratch
+.local
+dogfood-output
+docs/*
+!docs/openapi.yaml
+e2e
+apps/api/test
+apps/worker/test
 **/dist
 **/*.tsbuildinfo
 .git
